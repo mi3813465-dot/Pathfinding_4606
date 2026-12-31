@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# Generated benchmark output
+benchmark_results.png
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
