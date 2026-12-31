@@ -1,0 +1,40 @@
+"""Global configuration for AI Pathfinding Visualizer."""
+
+# Window Settings
+WINDOW_WIDTH = 1440
+WINDOW_HEIGHT = 860
+FPS = 60
+TITLE = "AI Pathfinding Visualizer — Studio Edition"
+
+# Layout Dimensions (Larger & More Readable)
+TOOLBAR_HEIGHT = 84
+SIDEBAR_WIDTH = 420
+STATUS_HEIGHT = 44
+GRID_PADDING = 16
+
+# Computed Grid Viewport
+GRID_AREA_X = SIDEBAR_WIDTH + GRID_PADDING
+GRID_AREA_Y = TOOLBAR_HEIGHT + GRID_PADDING
+GRID_AREA_WIDTH = WINDOW_WIDTH - SIDEBAR_WIDTH - (GRID_PADDING * 2)
+GRID_AREA_HEIGHT = WINDOW_HEIGHT - TOOLBAR_HEIGHT - STATUS_HEIGHT - (GRID_PADDING * 2)
+
+# Default Grid Specs
+DEFAULT_ROWS = 28
+DEFAULT_COLS = 44
+MIN_ROWS = 10
+MAX_ROWS = 55
+MIN_COLS = 15
+MAX_COLS = 80
+
+# Animation Defaults
+DEFAULT_SPEED = 60  # steps per second (1 - 240)
+MIN_SPEED = 1
+MAX_SPEED = 240
+
+# Weighted A* Default
+DEFAULT_WEIGHT = 1.5
+MIN_WEIGHT = 1.0
+MAX_WEIGHT = 5.0
+
+# Theme
+DEFAULT_THEME = "Cyber Slate"
